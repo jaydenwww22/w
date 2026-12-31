@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "killsound",
+  "version": "1.0.0",
+  "name": "Jaden Styles",
+  "description": "Kill-Sounds und Normal-Modus. K: Menü, B: Normal-Modus.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.killsound.KillSoundMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "breaks": {
+    "normaltaste": "*"
+  }
+}
